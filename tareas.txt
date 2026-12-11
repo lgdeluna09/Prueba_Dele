@@ -19,3 +19,5 @@ actividades con calendario
 en inicio en vez de la foto, imagen de la mascota
 
 GdeE todo junto
+
+ajustar a móvil
