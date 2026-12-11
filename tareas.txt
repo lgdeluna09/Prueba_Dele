@@ -6,7 +6,7 @@ contacto:
 
 miembros; foto y lista de cada uno y contacto
 
-guía de cómo usar latex
+guía de cómo usar latex + plantillas 
 
 galería 
 
@@ -21,3 +21,13 @@ en inicio en vez de la foto, imagen de la mascota
 GdeE todo junto
 
 ajustar a móvil
+
+revista de divulgación? radio?
+
+información erasmus
+
+donaciones a la rsef
+
+buzón de quejas y sugerencias
+
+posible app?
