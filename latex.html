@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="main.js"></script>
+  <link rel="stylesheet" href="estilos.css">
+  <title>Guía de LaTeX · Delegación RSEF UV</title>
+</head>
+<body>
+  <div id="header-placeholder"></div>
+  <main class="main-content reading-page">
+    <h1 class="section-title">Guía de <span class="notranslate">LaTeX</span></h1>
+    <p class="page-intro">Escribe ecuaciones, entrega problemas y prepara informes de laboratorio con plantillas que puedes editar.</p>
+
+    <section class="content-panel" aria-labelledby="primer-documento">
+      <h2 id="primer-documento">Tu primer documento</h2>
+      <ol>
+        <li>Crea un proyecto en <a href="https://www.overleaf.com/">Overleaf</a> o usa una instalación local de LaTeX.</li>
+        <li>Pega el siguiente ejemplo en <code>main.tex</code>. La parte antes de <code>\begin{document}</code> configura el documento y sus paquetes.</li>
+        <li>Compila con pdfLaTeX para generar el PDF. Edita el contenido entre <code>\begin{document}</code> y <code>\end{document}</code>.</li>
+      </ol>
+      <pre class="notranslate"><code>\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+
+\begin{document}
+\section{Energía cinética}
+Cuando la masa es $m$ y la rapidez es $v$,
+\begin{equation}
+  E_\mathrm{c} = \frac{1}{2} mv^2.
+\end{equation}
+\end{document}</code></pre>
+    </section>
+
+    <section class="content-panel" aria-labelledby="ecuaciones">
+      <h2 id="ecuaciones">Ecuaciones, figuras y referencias</h2>
+      <ul>
+        <li>Usa <code>$...$</code> para fórmulas en línea, <code>\[...\]</code> para una fórmula centrada y <code>equation</code> si quieres numerarla.</li>
+        <li>Escribe <code>x_i</code> para subíndices, <code>v^2</code> para exponentes y <code>\frac{a}{b}</code> para fracciones. Con <code>amsmath</code>, usa <code>align</code> y alinea cada fila con <code>&amp;</code>.</li>
+        <li>Añade <code>\usepackage{graphicx}</code>, sube la imagen al proyecto y úsala con <code>\includegraphics[width=.8\linewidth]{medidas.png}</code>.</li>
+        <li>Coloca <code>\label{fig:medidas}</code> después de la leyenda de una figura y usa <code>\ref{fig:medidas}</code> para citarla. Si aparece <code>??</code>, comprueba la etiqueta y vuelve a compilar.</li>
+        <li>Si falla la compilación, empieza por el primer error del registro. Revisa llaves, nombres de archivos y paquetes antes de corregir los errores siguientes.</li>
+      </ul>
+      <p><a href="https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes_">Tutorial de LaTeX en 30 minutos de Overleaf</a></p>
+    </section>
+
+    <section class="content-panel" aria-labelledby="plantillas">
+      <h2 id="plantillas">Plantillas descargables</h2>
+      <p>Descarga un archivo <code>.tex</code>, súbelo a un proyecto vacío y sustituye los datos de ejemplo por los tuyos.</p>
+      <ul class="resource-list">
+        <li><a href="plantillas/informe-laboratorio.tex" download>Informe de laboratorio (.tex)</a><span>Montaje, tabla de medidas, incertidumbres y conclusiones.</span></li>
+        <li><a href="plantillas/entrega-problemas.tex" download>Entrega de problemas (.tex)</a><span>Enunciado, desarrollo con ecuaciones alineadas y resultado.</span></li>
+        <li><a href="plantillas/presentacion-fisica.tex" download>Presentación de física (.tex)</a><span>Diapositivas Beamer con introducción, ecuaciones y resultados.</span></li>
+      </ul>
+    </section>
+  </main>
+  <div id="footer-placeholder"></div>
+</body>
+</html>

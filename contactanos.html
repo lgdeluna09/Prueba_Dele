@@ -1,53 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<link rel="stylesheet" type="text/css" href="estilos.css">
-<title>PruebaDeleUV</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="main.js"></script>
+  <link rel="stylesheet" href="estilos.css">
+  <title>Contáctanos · Delegación RSEF UV</title>
 </head>
 <body>
   <div id="header-placeholder"></div>
-  <main class="main-content">
-
+  <main class="main-content reading-page">
     <h1 class="section-title">Contáctanos</h1>
 
-    <div class="section-destacada">
-      <h2>Propón tu idea</h2>
-      <p>¿Tienes alguna iniciativa o propuesta? Rellena el siguiente formulario y la revisaremos lo antes posible.</p>
-
-      <iframe 
-        src="https://docs.google.com/forms/d/e/1FAIpQLScsTwaS0uDFSyYNS_Ym6obCwM4MOFJ8He613fJTW822kATSnQ/viewform?usp=dialog"
+    <section class="section-destacada" aria-labelledby="propuesta">
+      <h2 id="propuesta">Propón tu idea</h2>
+      <p>¿Tienes alguna iniciativa o propuesta? Rellena el formulario y la revisaremos lo antes posible.</p>
+      <a class="btn-destacado" href="https://docs.google.com/forms/d/e/1FAIpQLScsTwaS0uDFSyYNS_Ym6obCwM4MOFJ8He613fJTW822kATSnQ/viewform?usp=dialog">Abrir formulario</a>
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLScsTwaS0uDFSyYNS_Ym6obCwM4MOFJ8He613fJTW822kATSnQ/viewform?embedded=true"
         class="iframe-forms"
-        frameborder="0" 
-        marginheight="0" 
-        marginwidth="0">
-        Cargando…
+        title="Formulario de propuestas de la delegación"
+        loading="lazy">
       </iframe>
-    </div>
+    </section>
 
-  </main>
-  </header>
-  <main class="main-content">
-   
-<section class="section-destacada">
-      <h2>¿Cómo inscribirse en la RSEF?</h2>
-      <p>¿Quieres formar parte de la Real Sociedad Española de Física? Hemos preparado este breve vídeo de un minuto para guiarte paso a paso en el proceso de inscripción de forma rápida y sencilla.</p>
-      
-      <video width="100%" controls preload="metadata" playsinline>
-        <source src="video_inscripcion_rsef.MP4" type="video/MP4">
-        Tu navegador no soporta la reproducción de vídeos.
+    <section class="section-destacada" aria-labelledby="inscripcion">
+      <h2 id="inscripcion">¿Cómo inscribirse en la RSEF?</h2>
+      <p>Si quieres formar parte de la Real Sociedad Española de Física, este vídeo te guía paso a paso por la inscripción.</p>
+      <video controls preload="metadata" playsinline>
+        <source src="imagenes/video_inscripcion_rsef.MP4" type="video/mp4">
+        Tu navegador no puede reproducir este vídeo.
       </video>
     </section>
-   
-    <!-- Añadimos class="section-destacada" a este bloque de abajo -->
-    <div class="section-destacada">
-      <h1>Titulo genérico</h1>
-      <p>Esto es pa tener como un ejemplo de una caja con cosas, supongo que el resto será igual, poner copiar y pegar y eso no se gracias por dedicarte a leer esta tonteria</p>
-    </div>
-    
   </main>
   <div id="footer-placeholder"></div>
-
-  <script src="main.js"></script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}}
+
+\title{Informe de laboratorio\\Período de un péndulo}
+\author{Nombre y apellidos \\ Grado en Física}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Objetivo}
+Estimar la aceleración de la gravedad a partir del período de oscilación.
+
+\section{Fundamento y procedimiento}
+Para amplitudes pequeñas, el período cumple
+\begin{equation}
+  T \simeq 2\pi\sqrt{\frac{L}{g}}.
+\end{equation}
+Mide la longitud $L$ desde el punto de suspensión hasta el centro de la masa.
+Cronometra diez oscilaciones, repite la medida y divide el tiempo medio por diez.
+
+\section{Resultados}
+\begin{table}[ht]
+  \centering
+  \caption{Medidas de ejemplo para una longitud de \SI{0.500}{\metre}.}
+  \begin{tabular}{c S}
+    \toprule
+    Repetición & {Tiempo de diez oscilaciones (\si{\second})} \\
+    \midrule
+    1 & 14.20 \\
+    2 & 14.15 \\
+    3 & 14.22 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Calcula $g=4\pi^2L/T^2$. Si las medidas de $L$ y $T$ son independientes,
+propaga sus incertidumbres estándar con
+\[
+  u_g = g\sqrt{\left(\frac{u_L}{L}\right)^2
+             + \left(2\frac{u_T}{T}\right)^2}.
+\]
+Indica cómo has estimado $u_L$ y $u_T$ y escribe el resultado con unidades.
+
+\section{Discusión y conclusiones}
+Compara el resultado con un valor de referencia y explica qué efectos pueden
+limitar la precisión. Distingue la dispersión entre repeticiones de los sesgos.
+
+\end{document}
