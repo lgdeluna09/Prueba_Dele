@@ -5,7 +5,7 @@ if (headerPlaceholder) {
     <header class="header">
       <img alt="logo provisional" width="50" src="imagenes/Logoprovisionalrsef.jpg">
       <nav class="nav-links">
-        <a href="inicio.html">Inicio</a>
+        <a href="index.html">Inicio</a>
         <a href="actividades.html">Actividades</a>
         <a href="miembros.html">Miembros</a>
         <a href="contactanos.html">Contáctanos</a>
